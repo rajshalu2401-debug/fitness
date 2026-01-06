@@ -1,0 +1,88 @@
+#navbar a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+    color: black;
+    }
+
+.nav-content{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#searchcontent{
+    
+   margin-top: 0;
+   margin-left: 670px;
+  
+}
+
+#site-search{
+    padding: 15px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.register button{
+ border-radius: 5px;
+ padding: 10px;
+ height: 50px;
+ width: 150px;
+ background-color: #FF2E2E;
+}
+
+/* BLOG */
+.blogcontain img{
+width: 500px;
+height: 460px;
+}
+.blogcontain{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+}
+.contentblog{
+    text-align: center;
+    font-size: 29px;
+}
+.bloglefcontent{
+    width: 50%;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.blogrigcontent{
+    font-size: 25px;
+padding-top: 60px;
+}
+
+/* footer */
+
+.footercontent img{
+width: 200px;
+height: 200px;
+}
+
+.footercontent{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footercontent h4{
+ font-size: 18px;
+ font-weight: bold;
+}
+
+.footercontent ul{
+    list-style-type: none;
+}
+
+.logo1 h5{
+    font-size: 10px;
+}
+
+.logo1 .links{
+    display: flex;
+    justify-content: space-around;
+}

@@ -1,0 +1,403 @@
+*{
+    font-family: sans-serif;
+}
+
+
+/* navbar */
+#navbar a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+    color: black;
+    }
+
+.nav-content{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#searchcontent{
+    
+   margin-top: 0;
+   margin-left: 670px;
+  
+}
+
+#site-search{
+    padding: 15px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.register button{
+ border-radius: 5px;
+ padding: 10px;
+ height: 50px;
+ width: 150px;
+ background-color: #FF2E2E;
+}
+
+
+
+/* BANNER */
+
+
+.image-container {
+
+    position: relative;
+   /* width: 100%;  */
+    /* max-width: 500px;  */
+}
+
+.image-container img {
+    /* width: 1355px; */
+    width: 100%;
+    display: block; 
+}
+
+.image-content {
+   
+    position: absolute;
+    top: 40px;
+    bottom: 150px;
+    left: 350px;
+    color: white; 
+   /* padding: 10px 15px; */
+     border-radius: 5px;
+}
+
+.image-content h1{
+    margin-top: 80px;
+    font-size: 50px;
+}
+.image-content h2{
+    font-size: 40px;
+}
+.image-content .btn1{
+    background-color: #FF2E2E;
+    padding: 10px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+.image-container .btn{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+.image-content .para{
+    width: 70%;
+}
+
+
+/* CHOOSE CONTENT */
+
+
+.choose h2{
+    text-align: center;
+    padding: 20px;
+}
+.card1{
+    display: flex;
+     justify-content: space-around;
+    width: 1300px;
+   /* margin: 20px; */
+   
+   
+}
+
+.card-content{
+   margin: 20px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    
+}
+
+
+
+/* ABOUT US */
+
+.rightcontent h2{
+    text-align: center;
+}
+.bothside{
+    display: flex;
+}
+.rightcontent p{
+width: 80%;
+text-align: center;
+padding: 80px;
+font-size: 23px;
+}
+
+
+
+
+
+/* popular program */
+
+
+
+#program{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.prgmcontent{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.pgrm {
+    padding-bottom: 100px;
+}
+.prgmbox{
+   font-size: 12px;
+   border: 1px solid #ccc;
+   border-radius: 15px;
+   padding-bottom:20px ;
+   box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 0.5);
+   
+}
+.prgmbox h3{
+    font-size: 15px;
+    font-weight: bold;
+}
+.prgmbox h4{
+    font-size: 13px;
+}
+.prgmbox p{
+    color: #FF2E2E;
+}
+.prgmbox button{
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    padding-top: 10px;
+     box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 0.5);
+}
+
+
+
+/* subscribe */
+#subscribtion {
+    padding: 100px;
+}
+
+.subscribe{
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+}
+#subscribtion h3{
+    text-align: center;
+}
+.subs{
+    padding-bottom: 50px;
+}
+.plans{
+     justify-content: center;
+     border: 1px solid black;
+      box-shadow: 10px 10px 5px #aaaaaa;
+      padding: 20px;
+      margin: 10px;
+      border: 15px;
+      border-radius: 10px;
+     
+}
+
+
+
+.plans .amount1{
+color: gray;
+text-align: center;
+}
+
+.plans .trail1{
+color: white;
+background-color: black;
+border-radius: 5px;
+ padding: 8px;
+
+
+}
+
+.plans .amount2{
+color: #0000FF;
+text-align: center;
+}
+
+.plans .trail2{
+    color: white;
+    background-color: #0000FF;
+    border-radius: 5px;
+     padding: 8px;
+}
+    
+
+
+.plans .amount3{
+color: #FF0000;
+text-align: center;
+}
+
+.plans .trail3{
+    color: white;
+    background-color: #FF0000;
+    border-radius: 5px;
+    padding: 8px;
+    
+}
+
+.plans li{
+   list-style-type: none;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.twobtn{
+   
+    border-radius: 4px;
+}
+.twobtn .sub1{
+    border-radius: 10px;
+    color: white;
+    background-color: #FF0000;
+    padding: 10px;
+}
+
+.twobtn .sub2{
+    font-size: 8px;
+    width: 80px;
+}
+
+
+/* ourtrainers */
+
+#ourtrainers h3{
+    text-align: center;
+     padding-bottom: 100px;
+}
+.train{
+    display: flex;
+    justify-content: space-around;
+   
+   
+}
+.traincard img{
+    width: 200px;
+    height: 350px;
+}
+.traincard img{
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.traincard{
+    justify-content: center;
+       
+        /* border: 1px double black; */
+        border-radius: 15px;
+        border-right: 1px double;
+}
+.traincard ul{
+    list-style-type: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    color: #8B0000;
+
+
+}
+
+
+/* faq */
+
+#faquestion{
+     padding: 60px;
+    justify-items: center;
+}
+
+#faquestion h3{
+    padding: 100px;
+}
+
+
+
+
+/* footer */
+
+.footercontent img{
+width: 200px;
+height: 200px;
+}
+
+.footercontent{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footercontent h4{
+ font-size: 18px;
+ font-weight: bold;
+}
+
+.footercontent ul{
+    list-style-type: none;
+}
+
+.logo1 h5{
+    font-size: 10px;
+}
+
+.logo1 .links{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
+@media (max-width:320px){
+    .image-container{
+        width: 100%;
+    }
+   .navbar .content{
+        display: inline-block;
+    }
+.image-container {
+
+    position: relative;
+}
+    #searchcontent{
+    
+ 
+   margin-left: 10px;
+  
+}
+#site-search{
+    padding: 8px;
+    border-radius: 10px;
+    width: 200px;
+}
+#navbar > div{
+    display: inline-block;
+}
+#navbar > div > div:nth-child(2){
+    display: block;
+}
+body > div > div > h1{
+    padding: 10px;
+    font-size: 20px;
+     margin-top: 40px;
+}
+
+#choosecontent > div.card1 > div:nth-child(1){
+    display: inline-block;
+}
+ 
+}

@@ -1,0 +1,137 @@
+#navbar a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+    color: black;
+    }
+
+.nav-content{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#searchcontent{
+    
+   margin-top: 0;
+   margin-left: 670px;
+  
+}
+
+#site-search{
+    padding: 15px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.register button{
+ border-radius: 5px;
+ padding: 10px;
+ height: 50px;
+ width: 150px;
+ background-color: #FF2E2E;
+}
+
+
+
+/* tracking program */
+
+#trackingcontent img{
+padding-left: 300px;
+padding-right: 200px;
+padding-top: 100px;
+}
+/* trackplan */
+#trackplan{
+    padding-bottom: 80px;
+}
+.planone{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    font-size: 22px;
+}
+
+.plantwo{
+    text-align: center;
+    padding: 50px;
+    font-size: 22px;
+}
+
+.planthree{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    font-size: 22px;
+}
+
+
+/* PROGRESS */
+
+
+.weekprog ul{
+    list-style-type: none;
+}
+
+.weekprog h3{
+    font-size: 25px;
+}
+.intial h5{
+   font-weight: lighter;
+    font-size: 20px;
+}
+.perform h5{
+       font-weight: lighter;
+    font-size: 20px;
+}
+
+.intial{
+    font-size: 18px;
+}
+
+.perform{
+     font-size: 18px;
+}
+
+.protrack{
+    display: flex;
+    justify-content: space-around;
+}
+
+.graph img{
+width: 400px;
+height: 300px;
+padding-top: 50px;
+}
+
+/* footer */
+
+.footercontent img{
+width: 200px;
+height: 200px;
+}
+
+.footercontent{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footercontent h4{
+ font-size: 18px;
+ font-weight: bold;
+}
+
+.footercontent ul{
+    list-style-type: none;
+}
+
+.logo1 h5{
+    font-size: 10px;
+}
+
+.logo1 .links{
+    display: flex;
+    justify-content: space-around;
+}
+
+
